@@ -1,5 +1,5 @@
 <p align="center">
-    <img alt="Forward Deployed Engineer Roadmap" src="https://github.com/amitshekhariitbhu/forward-deployed-engineer-roadmap/blob/main/assets/banner.png">
+    <img alt="Forward Deployed Engineer Roadmap" src="assets/banner-coffee.svg">
 </p>
 
 # Forward Deployed Engineer Roadmap
